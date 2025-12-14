@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Հարսանյաց հրավիրատոմս</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Music -->
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Overlay -->
+<div class="overlay" id="overlay">
+  <p>Սեղմեք բացելու համար 🤍</p>
+</div>
+
+<div class="container hidden" id="container">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="anun">
+        <h1 class="names animate-slide-up">
+      Արման <span>և</span> Սաթեն
+    </h1>
+    </div>
+  </section>
+
+  <!-- TEXT + DATE -->
+  <section class="section animate-fade-up">
+    <p class="text" style="padding-top: 50px;">
+      Սիրով հրավիրում ենք Ձեզ  
+      մեր կյանքի ամենակարևոր օրվան
+    </p>
+
+    <p class="date" style="padding-bottom: 50px;">
+      23 Դեկտեմբեր 2025
+    </p>
+  </section>
+
+  <!-- COUNTDOWN -->
+  <section class="section animate-fade-up delay-1" style="background-color: #a47c6c30;">
+    <div class="countdown" style="padding-top: 50px; padding-bottom: 50px;">
+      <h2>Մինչ մեր օրը</h2>
+      <div class="time-boxes">
+        <div class="box">
+          <span id="days">0</span>
+          <small>օր</small>
+        </div>
+        <div class="box">
+          <span id="hours">0</span>
+          <small>ժամ</small>
+        </div>
+        <div class="box">
+          <span id="minutes">0</span>
+          <small>րոպե</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="section animate-fade-up delay-2">
+    <div class="timeline">
+      <h2 style="padding: 25px; padding-bottom: 35px;">Ժամանակացույց</h2>
+
+      
+      </div>
+
+      <div class="event">
+        <img src="home-unselected-state-svgrepo-com.svg" alt="Հարսի տուն">
+        <div class="event-info">
+          <span>13:00</span>
+          <p>Հարսի տուն</p>
+        </div>
+      </div>
+
+      <div class="event">
+        <img src="church-svgrepo-com.svg" alt="Եկեղեցի">
+        <div class="event-info">
+          <span>15:00</span>
+          <p>Եկեղեցի-Խոր Վիրապ</p>
+        </div>
+      </div>
+
+      <div class="event">
+        <img src="ring-bell-svgrepo-com (2).svg" alt="Ռեստորան">
+        <div class="event-info">
+          <span>15։30</span>
+          <p>Ռեստորան-Vahagni Hall</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+<!-- ...առաջին բոլոր section-ները մնացել են անփոփոխ ... -->
+
+<!-- RSVP / Participation notice -->
+<section class="section rsvp-section animate-fade-up delay-3">
+  <div class="rsvp-bg"></div>
+  <p class="rsvp-text" style="padding: 30px;">
+    Խնդրում ենք նախօրոք տեղեկացնել  
+    Ձեր մասնակցության մասին 🤍
+  </p>
+</section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
